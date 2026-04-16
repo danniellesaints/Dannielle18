@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dannielle | XVIII</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Bodoni+Moda:ital,wght@1,400;1,700&family=Montserrat:wght@200;300;400;600&display=swap');
+
+        :root {
+            /* LUXURY PALETTE */
+            --pearl-bg: #FDFCFB; 
+            --deep-onyx: #1A1A1A;
+            --soft-taupe: #8E847C;
+            
+            /* METALLIC GOLD (Reserved for Name/Numerals) */
+            --gold-metallic: linear-gradient(135deg, #B38728 0%, #FBF5B7 25%, #AA771C 50%, #FBF5B7 75%, #B38728 100%);
+            --gold-static: #C5A059;
+
+            /* DRESS CODE PALETTE */
+            --p1: #F4E4E1; --p2: #E8D5CC; --p3: #DDC3B6; --p4: #C2A69A;
+        }
+
+        body {
+            margin: 0; padding: 0;
+            background-color: var(--pearl-bg);
+            color: var(--deep-onyx);
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- HERO SECTION --- */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .invitation-text {
+            letter-spacing: 10px;
+            font-family: 'Cinzel';
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            color: var(--soft-taupe);
+            margin-bottom: 20px;
+        }
+
+        h1.gold-text {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-size: clamp(4.5rem, 20vw, 11rem);
+            margin: 0;
+            font-weight: 400;
+            line-height: 0.8;
+            background: var(--gold-metallic);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+
+        .roman-numeral {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(1.2rem, 5vw, 2rem);
+            letter-spacing: 20px;
+            margin-top: 30px;
+            font-weight: 600;
+            background: var(--gold-metallic);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .luxe-divider {
+            width: 60px;
+            height: 1px;
+            background: #ddd;
+            margin: 60px 0;
+        }
+
+        /* --- COUNTDOWN --- */
+        #countdown { display: flex; gap: 40px; margin-bottom: 20px; }
+        .unit-box { display: flex; flex-direction: column; min-width: 50px; }
+        .val { font-family: 'Cinzel'; font-size: 2.2rem; color: var(--deep-onyx); font-weight: 400; }
+        .lbl { font-size: 0.5rem; letter-spacing: 4px; text-transform: uppercase; color: var(--soft-taupe); margin-top: 5px; }
+
+        /* --- ADDRESS SECTION --- */
+        .info-section { padding: 120px 20px; background: white; border-top: 1px solid #f0f0f0; }
+        .date-line { font-family: 'Cinzel'; font-size: 1.5rem; letter-spacing: 8px; margin-bottom: 15px; }
+        .venue-title { font-size: 0.9rem; letter-spacing: 5px; color: var(--gold-static); text-transform: uppercase; font-weight: 600; margin-bottom: 15px; }
+        .full-address { font-size: 0.85rem; letter-spacing: 2px; color: #666; max-width: 400px; margin: 0 auto 60px; line-height: 1.6; }
+
+        .map-frame {
+            width: 100%;
+            max-width: 1000px;
+            height: 400px;
+            border: none;
+            filter: grayscale(1) contrast(1.1) brightness(0.9);
+            box-shadow: 0 40px 80px rgba(0,0,0,0.04);
+        }
+
+        /* --- DRESS CODE --- */
+        .dress-section { padding: 150px 20px; background: var(--pearl-bg); }
+        .palette { display: flex; justify-content: center; gap: 20px; margin-bottom: 50px; }
+        .dot { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.05); }
+
+        .quote-text {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-size: 1.3rem;
+            line-height: 1.9;
+            max-width: 600px;
+            margin: 0 auto;
+            color: #333;
+        }
+
+        .strict-notice {
+            font-size: 0.65rem;
+            letter-spacing: 5px;
+            font-weight: 700;
+            color: #999;
+            text-transform: uppercase;
+            display: block;
+            margin-top: 50px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            display: inline-block;
+        }
+
+        /* --- RSVP (MINIMALIST CHARCOAL) --- */
+        .rsvp-section { padding: 100px 20px 150px; background: white; }
+        .rsvp-card {
+            max-width: 500px;
+            margin: 0 auto;
+            background: var(--deep-onyx);
+            padding: 90px 60px;
+            color: white;
+            box-shadow: 0 30px 100px rgba(0,0,0,0.15);
+        }
+
+        .rsvp-card h2 { font-family: 'Cinzel'; letter-spacing: 15px; font-size: 2.2rem; margin-bottom: 10px; color: white; }
+        
+        input, select {
+            width: 100%; background: transparent; border: none;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 20px 0; margin-bottom: 40px; color: white;
+            font-family: 'Montserrat'; outline: none; font-size: 0.85rem; letter-spacing: 2px;
+        }
+
+        .btn-minimal {
+            background: white;
+            color: var(--deep-onyx); border: none; padding: 25px; width: 100%;
+            font-family: 'Cinzel'; letter-spacing: 8px; cursor: pointer;
+            font-weight: 700; transition: 0.4s;
+        }
+        .btn-minimal:hover { background: #e0e0e0; letter-spacing: 10px; }
+
+        @media (max-width: 600px) {
+            #countdown { gap: 20px; }
+            .val { font-size: 1.6rem; }
+            .rsvp-card { padding: 60px 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p class="invitation-text">The pleasure of your company is requested</p>
+        <h1 class="gold-text">Dannielle</h1>
+        <div class="roman-numeral">XVIII</div>
+        
+        <div class="luxe-divider"></div>
+
+        <div id="countdown">
+            <div class="unit-box"><span class="val" id="days">00</span><span class="lbl">Days</span></div>
+            <div class="unit-box"><span class="val" id="hours">00</span><span class="lbl">Hrs</span></div>
+            <div class="unit-box"><span class="val" id="mins">00</span><span class="lbl">Min</span></div>
+            <div class="unit-box"><span class="val" id="secs">00</span><span class="lbl">Sec</span></div>
+        </div>
+    </header>
+
+    <section class="info-section">
+        <div class="date-line">MAY 09 . 2026 | 6:00 PM</div>
+        <div class="venue-title">Parini Private Resort</div>
+        <p class="full-address">44 ATIS ST. AURORA SUBDIVISION,<br>ANGONO, RIZAL</p>
+
+        <iframe class="map-frame" 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3862.0315804368533!2d121.151325!3d14.540139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c77c68b753f7%3A0x6d9f75a76e0a16b!2sAurora%20Subdivision%2C%20Angono%2C%20Rizal!5e0!3m2!1sen!2sph!4v1713270000000" 
+            allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <section class="dress-section">
+        <div style="font-family: 'Cinzel'; letter-spacing: 10px; margin-bottom: 40px; font-size: 1.2rem;">DRESS CODE</div>
+        
+        <div class="palette">
+            <div class="dot" style="background: var(--p1);"></div>
+            <div class="dot" style="background: var(--p2);"></div>
+            <div class="dot" style="background: var(--p3);"></div>
+            <div class="dot" style="background: var(--p4);"></div>
+        </div>
+
+        <p class="quote-text">
+            "Your presence is our greatest gift. To honor the evening, please arrive in your best formal or semi formal attire."
+        </p>
+
+        <span class="strict-notice">Strictly No: Denim, Sando, or Shorts</span>
+    </section>
+
+    <div class="rsvp-section">
+        <div class="rsvp-card">
+            <h2>RSVP</h2>
+            <p style="font-size: 0.7rem; letter-spacing: 4px; margin-bottom: 60px; color: var(--soft-taupe);">BY APRIL 25 . 2026</p>
+            
+            <form action="https://formspree.io/f/mbdqroed" method="POST">
+                <input type="text" name="Guest" placeholder="ENTER YOUR FULL NAME" required>
+                <select name="Attendance" required>
+                    <option value="" disabled selected>CONFIRM ATTENDANCE</option>
+                    <option value="Accepted">Accepted with Pleasure</option>
+                    <option value="Declined">Declined with Regret</option>
+                </select>
+                <button type="submit" class="btn-minimal">SUBMIT RSVP</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const targetDate = new Date("May 9, 2026 18:00:00").getTime();
+        function updateTimer() {
+            const now = new Date().getTime();
+            const dist = targetDate - now;
+            if (dist < 0) return;
+            document.getElementById("days").innerText = Math.floor(dist / 86400000).toString().padStart(2, '0');
+            document.getElementById("hours").innerText = Math.floor((dist % 86400000) / 3600000).toString().padStart(2, '0');
+            document.getElementById("mins").innerText = Math.floor((dist % 3600000) / 60000).toString().padStart(2, '0');
+            document.getElementById("secs").innerText = Math.floor((dist % 60000) / 1000).toString().padStart(2, '0');
+        }
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
